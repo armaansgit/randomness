@@ -148,3 +148,18 @@ F* ck every music app use Sound Cloud
 If you still wondering what I am talking about sorry you're not that into Mathematics.
 
 21/11/26
+
+# Don't go back to sleep
+
+The early breeze at dawn 
+is the keeper of secrets. 
+Don't go back to sleep! 
+It is time for prayer, 
+time to find what 
+is your real need. 
+Don't go back to sleep! 
+The door of the One 
+is open, always. 
+Don’t go back to sleep!
+
+3/12/26
