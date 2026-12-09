@@ -163,3 +163,9 @@ is open, always.
 Don’t go back to sleep!
 
 3/12/26
+
+# The Call
+“Go on a journey from self to Self, my friend . . .
+Such a journey transforms the earth into a mine of gold.”
+
+9/12/26
