@@ -106,6 +106,31 @@ def md_to_html(md):
     return ''.join(out)
 
 
+def dated_logs_to_html(md):
+    out = []
+    current_log = []
+
+    for line in md.split('\n'):
+        date_match = re.fullmatch(r'\s*(\d{1,2}/\d{1,2}/\d{2,4})\s*', line)
+        if date_match:
+            log_md = '\n'.join(current_log).strip()
+            if log_md:
+                out.append(
+                    '<details class="log-entry">\n'
+                    f'<summary>{html.escape(date_match.group(1))}</summary>\n'
+                    f'<div class="log-content">\n{md_to_html(log_md)}</div>\n'
+                    '</details>\n'
+                )
+            current_log = []
+        else:
+            current_log.append(line)
+
+    if '\n'.join(current_log).strip():
+        raise ValueError('Add a date at the end of the latest log before building.')
+
+    return ''.join(out)
+
+
 def inline(text):
     text = re.sub(r'!\[([^\]]*)\]\(([^)]+)\)', r'<img src="\2" alt="\1">', text)
     text = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', text)
@@ -121,7 +146,12 @@ def build():
     with open('everything.md', 'r') as f:
         md = f.read()
 
-    content = md_to_html(md)
+    logs_marker = '<!-- dated-logs -->'
+    if logs_marker not in md:
+        raise ValueError('Add the dated-logs marker before the first dated log.')
+
+    intro_md, logs_md = md.split(logs_marker, 1)
+    content = md_to_html(intro_md) + dated_logs_to_html(logs_md)
 
     page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -158,6 +188,12 @@ code{{background:rgba(139,26,26,0.1);padding:1px 3px;font-family:'Departure Mono
 pre{{background:rgba(139,26,26,0.08);border:1px solid rgba(139,26,26,0.15);padding:8px;margin:8px 0;overflow-x:auto}}
 pre code{{background:none;padding:0}}
 img{{max-width:100%;margin:8px 0}}
+details.log-entry{{margin:6px 0}}
+details.log-entry summary{{cursor:pointer;list-style:none;padding:4px 0;user-select:none}}
+details.log-entry summary::-webkit-details-marker{{display:none}}
+details.log-entry summary::before{{content:'▸ ';opacity:0.6}}
+details.log-entry[open]>summary::before{{content:'▾ '}}
+details.log-content{{padding-left:12px}}
 </style>
 </head>
 <body>
