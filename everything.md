@@ -16,7 +16,7 @@ Well, I have two answers for that:
 # What’s this website running on?
 
 Just a single HTML file, a single .md file, and a ~300-line Python script that converts my Markdown into HTML
-Font is Departure Mono: https://departuremono.com/
+Fonts are Liberation Mono and DejaVu Sans Condensed.
 
 <!-- dated-logs -->
 
