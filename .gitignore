@@ -1,2 +1,8 @@
 # Editor autosave files
 \#*#
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
