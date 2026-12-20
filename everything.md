@@ -171,3 +171,15 @@ Don’t go back to sleep!
 Such a journey transforms the earth into a mine of gold.”
 
 9/12/26
+
+# Art
+Everybody knows what It's like to create and artistic moment,
+so-called artistic moment, because It's really just heightened humanism,
+just a heightened human languag.
+If you've spent a night making love, you know exactly what it is means to strip you ego down
+when you are there expressing yourself wordlessly,, collaborating on a moment
+replenishing or even completely inpirational in a way you could never imagine.
+That's the way art really is.
+
+20/12/26
+
