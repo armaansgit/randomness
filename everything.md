@@ -186,3 +186,8 @@ That's the way art really is.
 It's solid 6/10 for a long drive rest I don't know... 
 
 22/12/26
+
+# Aesthetic
+“Romanticize everything that sucks, and voilà, you’ve created a whole new aesthetic.”
+
+23/12/26
