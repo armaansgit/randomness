@@ -161,6 +161,13 @@ def build():
 <title>яaид0mnэss</title>
 <style>
 @font-face {{
+    font-family: 'UnifrakturMaguntia';
+    src: url('UnifrakturMaguntia-Book.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}}
+@font-face {{
     font-family: 'Liberation Mono';
     src: url('LiberationMono-Regular.ttf') format('truetype');
     font-weight: 400;
@@ -194,13 +201,13 @@ body{{
     text-align:center;
 }}
 header{{position:sticky;top:0;background:#3A55B3;padding:8px 12px;display:flex;justify-content:center;align-items:baseline;z-index:100}}
-header .name{{font-family:'DejaVu Sans Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:20px;line-height:1.1;letter-spacing:0}}
+header .name{{font-family:'UnifrakturMaguntia',Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;letter-spacing:0}}
 main{{max-width:76ch;margin:0 auto;padding:16px 12px}}
-h1,h2,h3{{font-family:'DejaVu Sans Condensed','Arial Narrow',sans-serif;font-weight:700;letter-spacing:0;line-height:1.15}}
-h1{{font-size:22px;margin:20px 0 6px 0}}
+h1,h2,h3{{font-family:'UnifrakturMaguntia',Georgia,serif;font-weight:400;letter-spacing:0;line-height:1.2}}
+h1{{font-size:26px;margin:20px 0 6px 0}}
 h1:first-child{{margin-top:0}}
-h2{{font-size:19px;margin:16px 0 4px 0}}
-h3{{font-size:17px;margin:12px 0 4px 0}}
+h2{{font-size:23px;margin:16px 0 4px 0}}
+h3{{font-size:21px;margin:12px 0 4px 0}}
 p{{margin-bottom:8px}}
 a{{color:inherit;text-decoration:underline;text-underline-offset:3px}}
 a:hover{{text-decoration-thickness:2px}}
